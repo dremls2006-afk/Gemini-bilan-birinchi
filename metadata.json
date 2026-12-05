@@ -1,0 +1,8 @@
+{
+  "name": "LexiUz — English-Uzbek Audio Flashcards",
+  "description": "Modern dark-mode English-Uzbek vocabulary flashcard studio with Web Speech API pronunciation, sequential audio playback, custom word creation, and self-test quiz mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
